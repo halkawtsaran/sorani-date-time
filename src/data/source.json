@@ -1,0 +1,8 @@
+{
+  "package": "@formatjs/intl-datetimeformat",
+  "version": "7.8.0",
+  "files": {
+    "locale-data/ckb.js": "426ec1a3099bfbc3bca81f33ab726439dfc79c6e2f7f58429322b73a8e1049d5",
+    "add-all-tz.js": "6e0ed749484931ec218d84c6e9607683e010f460133c185624ce3b0eb89eff53"
+  }
+}

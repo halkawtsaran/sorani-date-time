@@ -1,0 +1,22 @@
+{
+  "name": "sorani-date-time",
+  "version": "0.1.0",
+  "description": "Portable Central Kurdish (Sorani) date and time formatting for JavaScript.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@formatjs/intl-datetimeformat": "7.8.0"
+  }
+}
